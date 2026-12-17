@@ -1,25 +1,45 @@
-# Omega Desktop
+<p align="center">
+  <img src="./assets/omega-app-icon.svg" width="88" height="88" alt="Omega">
+</p>
 
-[![Latest stable release](https://img.shields.io/github/v/release/haidonglethqb/omega-releases?label=Latest%20release&color=6755cf)](https://github.com/haidonglethqb/omega-releases/releases/latest)
+<h1 align="center">Omega Desktop</h1>
 
-Omega is a desktop coding assistant for working with AI models, accounts, and projects in one place.
+<p align="center">
+  <strong>Point to a bug in the browser. Ask an agent to fix it. Review the diff.</strong><br>
+  One desktop workspace for coding with multiple AI models and accounts.
+</p>
 
-## Download the latest version
+<p align="center">
+  <a href="https://github.com/haidonglethqb/omega-releases/releases/latest/download/Omega-win-x64-setup.exe"><img src="https://img.shields.io/badge/Windows_x64-Installer-2563EB?style=for-the-badge" alt="Download Windows x64 installer"></a>
+  <a href="https://github.com/haidonglethqb/omega-releases/releases/latest/download/Omega-win-x64-portable.exe"><img src="https://img.shields.io/badge/Windows_x64-Portable-475569?style=for-the-badge" alt="Download Windows x64 portable"></a>
+  <a href="https://github.com/haidonglethqb/omega-releases/releases/latest/download/Omega-mac-arm64.dmg"><img src="https://img.shields.io/badge/macOS-Apple_Silicon-7C3AED?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="Download for macOS 13 or later on Apple Silicon"></a>
+</p>
 
-| Platform | Download | Which one should I choose? |
-| --- | --- | --- |
-| Windows x64 | **[Windows installer (.exe)](https://github.com/haidonglethqb/omega-releases/releases/latest/download/Omega-win-x64-setup.exe)** | Recommended for Windows. Installs Omega and supports automatic updates. |
-| Windows x64 | [Portable (.exe)](https://github.com/haidonglethqb/omega-releases/releases/latest/download/Omega-win-x64-portable.exe) | Run without installing. Download a new copy to update. |
-| macOS 13+ on Apple Silicon | **[Mac disk image (.dmg)](https://github.com/haidonglethqb/omega-releases/releases/latest/download/Omega-mac-arm64.dmg)** | Open the disk image and drag Omega into Applications. |
+<p align="center">
+  <a href="https://github.com/haidonglethqb/omega-releases/releases/latest"><img src="https://img.shields.io/github/v/release/haidonglethqb/omega-releases?label=Latest&amp;color=7357D9&amp;style=flat-square" alt="Latest release"></a>
+  &nbsp; · &nbsp; <a href="https://github.com/haidonglethqb/omega-releases/releases">All releases</a>
+  &nbsp; · &nbsp; <a href="https://github.com/haidonglethqb/omega-releases/releases/latest/download/SHA256SUMS.txt">SHA-256 checksums</a>
+</p>
 
-[Release notes](https://github.com/haidonglethqb/omega-releases/releases/latest) · [All versions](https://github.com/haidonglethqb/omega-releases/releases) · [SHA-256 checksums](https://github.com/haidonglethqb/omega-releases/releases/latest/download/SHA256SUMS.txt)
+<p align="center">
+  <img src="./assets/omega-workspace.png" width="100%" alt="Omega workspace showing a sign-in review in chat alongside a background agent checking the same project. Sample data.">
+</p>
 
-## Updating Omega
+## Inside the workspace
 
-**Windows installer** — Omega checks for updates at startup and every 30 minutes. To check manually, open **Settings → Application → Software updates**. Save your work before choosing **Restart & Update**.
+| **Preview** | **Agents** | **Changes** |
+| :--- | :--- | :--- |
+| Select an element on a live page and show the agent exactly what needs fixing. Compare desktop and mobile layouts. | Follow background tasks while you keep chatting. See which steps are running and which have finished. | Review edits file by file, compare the result with the original, and decide what to keep. |
 
-**Windows portable and macOS** — Use **Download Update** in Omega or choose the matching download above. Quit Omega before replacing your existing copy.
+## Choose your download
 
-## Before installing
+**Windows x64** &nbsp;·&nbsp; The [installer](https://github.com/haidonglethqb/omega-releases/releases/latest/download/Omega-win-x64-setup.exe) downloads updates in the background. Choose [portable](https://github.com/haidonglethqb/omega-releases/releases/latest/download/Omega-win-x64-portable.exe) to run Omega without installing it.
 
-Windows builds are unsigned. The Mac app is ad hoc signed and has not been notarized. Your operating system may display a security warning. Download from this repository and compare the file’s SHA-256 digest with the checksums for the same release.
+**macOS 13+** &nbsp;·&nbsp; The [Mac download](https://github.com/haidonglethqb/omega-releases/releases/latest/download/Omega-mac-arm64.dmg) is for Apple Silicon. Mac and Windows portable users can download each new version from this page.
+
+<details>
+<summary><strong>About signing and checksums</strong></summary>
+
+Windows builds are unsigned. The Mac app is ad hoc signed and has not been notarized. Your system may show a security warning. You can compare your download with the SHA-256 checksums listed under the [matching release](https://github.com/haidonglethqb/omega-releases/releases).
+
+</details>

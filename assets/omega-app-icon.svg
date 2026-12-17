@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+<title>Omega app icon</title>
+<defs><linearGradient id="aAurora" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F8CFF"/><stop offset="0.55" stop-color="#8B5CF6"/><stop offset="1" stop-color="#D946EF"/></linearGradient><linearGradient id="aSheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.32"/><stop offset="0.42" stop-color="#ffffff" stop-opacity="0"/></linearGradient><filter id="aGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter></defs>
+<rect x="48" y="48" width="928" height="928" rx="283.04" fill="url(#aAurora)"/><rect x="48" y="48" width="928" height="928" rx="283.04" fill="url(#aSheen)"/>
+<g transform="translate(512,500) scale(5.62) translate(-38.01,-72.31)"><path d="M37.89,36.72C48.11,36.72 56.27,39.53 62.38,45.17C68.48,50.8 71.53,58.58 71.53,68.51C71.53,80.97 65.89,90.89 54.59,98.24L71.53,98.24L71.53,107.91L44.38,107.91L44.38,98.24C54.41,90.59 59.42,81.09 59.42,69.73C59.42,62.66 57.45,57.07 53.49,52.95C49.54,48.84 44.43,46.78 38.18,46.78C31.87,46.78 26.7,48.84 22.68,52.98C18.66,57.11 16.65,62.76 16.65,69.92C16.65,81.18 21.65,90.62 31.64,98.24L31.64,107.91L4.49,107.91L4.49,98.24L21.29,98.24C10.12,90.95 4.54,81.07 4.54,68.6C4.54,58.71 7.6,50.92 13.72,45.24C19.84,39.56 27.9,36.72 37.89,36.72Z" fill="#ffffff"/></g>
+</svg>
